@@ -58,7 +58,7 @@
     "@rsbuild/plugin-babel": "2.1.0",
     "@rstest/coverage-istanbul": "^0.12.6",
     "@rstest/core": "^0.12.6",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@vant/area-data": "workspace:*",
     "@vant/cli": "workspace:*",
     "@vant/icons": "workspace:*",
